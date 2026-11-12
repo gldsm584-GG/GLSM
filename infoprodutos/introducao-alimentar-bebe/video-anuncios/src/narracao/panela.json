@@ -1,0 +1,384 @@
+{
+    "duracao":  27.759,
+    "segments":  [
+                     {
+                         "words":  [
+                                       {
+                                           "start":  0.079,
+                                           "end":  0.15,
+                                           "word":  " A"
+                                       },
+                                       {
+                                           "start":  0.15,
+                                           "end":  0.613,
+                                           "word":  " comida"
+                                       },
+                                       {
+                                           "start":  0.613,
+                                           "end":  0.711,
+                                           "word":  " do"
+                                       },
+                                       {
+                                           "start":  0.711,
+                                           "end":  1,
+                                           "word":  " bebê"
+                                       },
+                                       {
+                                           "start":  1,
+                                           "end":  1.305,
+                                           "word":  " pode"
+                                       },
+                                       {
+                                           "start":  1.305,
+                                           "end":  1.67,
+                                           "word":  " sair"
+                                       },
+                                       {
+                                           "start":  1.67,
+                                           "end":  1.793,
+                                           "word":  " da"
+                                       },
+                                       {
+                                           "start":  1.793,
+                                           "end":  2.19,
+                                           "word":  " mesma"
+                                       },
+                                       {
+                                           "start":  2.19,
+                                           "end":  2.654,
+                                           "word":  " panela"
+                                       },
+                                       {
+                                           "start":  2.654,
+                                           "end":  2.773,
+                                           "word":  " da"
+                                       },
+                                       {
+                                           "start":  2.773,
+                                           "end":  4.132,
+                                           "word":  " família."
+                                       },
+                                       {
+                                           "start":  4.132,
+                                           "end":  4.201,
+                                           "word":  " O"
+                                       },
+                                       {
+                                           "start":  4.201,
+                                           "end":  4.321,
+                                           "word":  " Da"
+                                       },
+                                       {
+                                           "start":  4.321,
+                                           "end":  4.785,
+                                           "word":  " Panela"
+                                       },
+                                       {
+                                           "start":  4.785,
+                                           "end":  5.006,
+                                           "word":  " pro"
+                                       },
+                                       {
+                                           "start":  5.006,
+                                           "end":  5.542,
+                                           "word":  " Pratinho"
+                                       },
+                                       {
+                                           "start":  5.542,
+                                           "end":  6.028,
+                                           "word":  " mostra"
+                                       },
+                                       {
+                                           "start":  6.028,
+                                           "end":  6.292,
+                                           "word":  " como"
+                                       },
+                                       {
+                                           "start":  6.292,
+                                           "end":  6.787,
+                                           "word":  " separar"
+                                       },
+                                       {
+                                           "start":  6.787,
+                                           "end":  6.861,
+                                           "word":  " a"
+                                       },
+                                       {
+                                           "start":  6.861,
+                                           "end":  7.323,
+                                           "word":  " porção"
+                                       },
+                                       {
+                                           "start":  7.323,
+                                           "end":  7.686,
+                                           "word":  " antes"
+                                       },
+                                       {
+                                           "start":  7.686,
+                                           "end":  7.821,
+                                           "word":  " de"
+                                       },
+                                       {
+                                           "start":  7.821,
+                                           "end":  8.311,
+                                           "word":  " acertar"
+                                       },
+                                       {
+                                           "start":  8.311,
+                                           "end":  8.369,
+                                           "word":  " o"
+                                       },
+                                       {
+                                           "start":  8.369,
+                                           "end":  8.68,
+                                           "word":  " sal"
+                                       },
+                                       {
+                                           "start":  8.68,
+                                           "end":  8.761,
+                                           "word":  " e"
+                                       },
+                                       {
+                                           "start":  8.761,
+                                           "end":  9.041,
+                                           "word":  " como"
+                                       },
+                                       {
+                                           "start":  9.041,
+                                           "end":  9.514,
+                                           "word":  " ajustar"
+                                       },
+                                       {
+                                           "start":  9.514,
+                                           "end":  9.581,
+                                           "word":  " a"
+                                       },
+                                       {
+                                           "start":  9.581,
+                                           "end":  10.112,
+                                           "word":  " textura"
+                                       },
+                                       {
+                                           "start":  10.112,
+                                           "end":  10.232,
+                                           "word":  " em"
+                                       },
+                                       {
+                                           "start":  10.232,
+                                           "end":  10.558,
+                                           "word":  " cada"
+                                       },
+                                       {
+                                           "start":  10.558,
+                                           "end":  11.261,
+                                           "word":  " idade:"
+                                       },
+                                       {
+                                           "start":  11.261,
+                                           "end":  11.473,
+                                           "word":  " bem"
+                                       },
+                                       {
+                                           "start":  11.473,
+                                           "end":  12.072,
+                                           "word":  " amassado"
+                                       },
+                                       {
+                                           "start":  12.072,
+                                           "end":  12.241,
+                                           "word":  " aos"
+                                       },
+                                       {
+                                           "start":  12.241,
+                                           "end":  12.387,
+                                           "word":  " 6"
+                                       },
+                                       {
+                                           "start":  12.387,
+                                           "end":  13.26,
+                                           "word":  " meses,"
+                                       },
+                                       {
+                                           "start":  13.26,
+                                           "end":  13.622,
+                                           "word":  " menos"
+                                       },
+                                       {
+                                           "start":  13.622,
+                                           "end":  14.234,
+                                           "word":  " amassado"
+                                       },
+                                       {
+                                           "start":  14.234,
+                                           "end":  14.409,
+                                           "word":  " aos"
+                                       },
+                                       {
+                                           "start":  14.409,
+                                           "end":  14.619,
+                                           "word":  " 7"
+                                       },
+                                       {
+                                           "start":  14.619,
+                                           "end":  14.829,
+                                           "word":  " e"
+                                       },
+                                       {
+                                           "start":  14.829,
+                                           "end":  15.421,
+                                           "word":  " 8,"
+                                       },
+                                       {
+                                           "start":  15.421,
+                                           "end":  15.93,
+                                           "word":  " picado"
+                                       },
+                                       {
+                                           "start":  15.93,
+                                           "end":  16.131,
+                                           "word":  " dos"
+                                       },
+                                       {
+                                           "start":  16.131,
+                                           "end":  16.259,
+                                           "word":  " 9"
+                                       },
+                                       {
+                                           "start":  16.259,
+                                           "end":  16.642,
+                                           "word":  " aos"
+                                       },
+                                       {
+                                           "start":  16.642,
+                                           "end":  16.955,
+                                           "word":  " 11"
+                                       },
+                                       {
+                                           "start":  16.955,
+                                           "end":  17.112,
+                                           "word":  " e"
+                                       },
+                                       {
+                                           "start":  17.112,
+                                           "end":  17.23,
+                                           "word":  " em"
+                                       },
+                                       {
+                                           "start":  17.23,
+                                           "end":  17.819,
+                                           "word":  " pedaços"
+                                       },
+                                       {
+                                           "start":  17.819,
+                                           "end":  18.255,
+                                           "word":  " depois"
+                                       },
+                                       {
+                                           "start":  18.255,
+                                           "end":  18.366,
+                                           "word":  " de"
+                                       },
+                                       {
+                                           "start":  18.366,
+                                           "end":  18.61,
+                                           "word":  " 1"
+                                       },
+                                       {
+                                           "start":  18.61,
+                                           "end":  19.584,
+                                           "word":  " ano."
+                                       },
+                                       {
+                                           "start":  19.584,
+                                           "end":  19.853,
+                                           "word":  " São"
+                                       },
+                                       {
+                                           "start":  19.853,
+                                           "end":  20.226,
+                                           "word":  " 300"
+                                       },
+                                       {
+                                           "start":  20.226,
+                                           "end":  21.221,
+                                           "word":  " receitas"
+                                       },
+                                       {
+                                           "start":  21.221,
+                                           "end":  21.391,
+                                           "word":  " com"
+                                       },
+                                       {
+                                           "start":  21.391,
+                                           "end":  22.079,
+                                           "word":  " foto,"
+                                       },
+                                       {
+                                           "start":  22.079,
+                                           "end":  22.288,
+                                           "word":  " com"
+                                       },
+                                       {
+                                           "start":  22.288,
+                                           "end":  22.654,
+                                           "word":  " base"
+                                       },
+                                       {
+                                           "start":  22.654,
+                                           "end":  22.776,
+                                           "word":  " no"
+                                       },
+                                       {
+                                           "start":  22.776,
+                                           "end":  23.024,
+                                           "word":  " Guia"
+                                       },
+                                       {
+                                           "start":  23.024,
+                                           "end":  23.574,
+                                           "word":  " Alimentar"
+                                       },
+                                       {
+                                           "start":  23.574,
+                                           "end":  23.676,
+                                           "word":  " do"
+                                       },
+                                       {
+                                           "start":  23.676,
+                                           "end":  24.279,
+                                           "word":  " Ministério"
+                                       },
+                                       {
+                                           "start":  24.279,
+                                           "end":  24.399,
+                                           "word":  " da"
+                                       },
+                                       {
+                                           "start":  24.399,
+                                           "end":  25.717,
+                                           "word":  " Saúde."
+                                       },
+                                       {
+                                           "start":  25.717,
+                                           "end":  26.092,
+                                           "word":  " Toque"
+                                       },
+                                       {
+                                           "start":  26.092,
+                                           "end":  26.192,
+                                           "word":  " em"
+                                       },
+                                       {
+                                           "start":  26.192,
+                                           "end":  26.632,
+                                           "word":  " Saiba"
+                                       },
+                                       {
+                                           "start":  26.632,
+                                           "end":  27.759,
+                                           "word":  " mais."
+                                       }
+                                   ]
+                     }
+                 ]
+}

@@ -45,3 +45,19 @@ dados/*
 
 # Vídeo feito de um áudio de WhatsApp de outra pessoa (voz e fala dela): fica só no PC
 saidas/outros/video-metodo-campanha/
+# Testes do Concat e das vozes: têm a voz do Gustavo, clipes de outros perfis e MP4 grandes; ficam só no PC
+saidas/outros/teste-concat/
+# Da Panela pro Pratinho (produto pago, o repositório é público): PDFs e a pasta de entrega ficam só no PC (as fotos já estão em receitas/.gitignore)
+infoprodutos/introducao-alimentar-bebe/entregaveis/
+infoprodutos/introducao-alimentar-bebe/entrega/
+# Vídeos do Da Panela pro Pratinho: as imagens do kit (pagas), a narração e os MP4 ficam só no PC; os clipes baixados do Instagram também (são de outros perfis)
+infoprodutos/introducao-alimentar-bebe/video-anuncios/public/
+infoprodutos/introducao-alimentar-bebe/video-anuncios/out/
+infoprodutos/introducao-alimentar-bebe/videos para anuncios/
+# Vídeos prontos dos anúncios (voz do Gustavo e da cliente, clipes de outros perfis): só no PC
+infoprodutos/introducao-alimentar-bebe/videos-prontos/
+# Da Panela pro Pratinho: o texto do produto pago (as 300 receitas, a lista do Essencial, o texto dos guias e a descrição dos pratos) fica só no PC (2026-11-12)
+infoprodutos/introducao-alimentar-bebe/receitas/fase-*.json
+infoprodutos/introducao-alimentar-bebe/receitas/essencial.json
+infoprodutos/introducao-alimentar-bebe/receitas/guias.mjs
+infoprodutos/introducao-alimentar-bebe/receitas/prompts-fotos.md

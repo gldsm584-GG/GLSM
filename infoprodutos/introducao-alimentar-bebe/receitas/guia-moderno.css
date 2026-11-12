@@ -1,0 +1,109 @@
+/* Guias (início, segurança, finger foods e BLW): visual de revista com as cores da página de vendas.
+   Só cor chapada. Sem degradê, sombra ou transparência: o leitor de PDF do app (pdf.js) não desenha.
+   O rodapé com nome do guia e número da página vem de guias.mjs (@page). */
+@page { size: A4; margin: 15mm 15mm 16mm; }
+@page :first { margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Nunito", sans-serif; color: #33302c; font-size: 10.3pt; line-height: 1.45; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; counter-reset: secao; }
+p { margin: 0 0 2mm; }
+b { font-weight: 800; color: #2b211b; }
+figure { margin: 0; }
+.bloco { break-inside: avoid; }
+
+/* Títulos: seção com número em círculo, subtítulo com losango */
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 21pt; line-height: 1.12; color: #3a2a20; letter-spacing: -.01em; margin: 0 0 4mm; padding-bottom: 2.5mm; border-bottom: .5mm solid #eadfcd; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+h1::before { counter-increment: secao; content: counter(secao, decimal-leading-zero); flex: none; width: 11mm; height: 11mm; border-radius: 50%; background: #ad4f2a; color: #fff; font: 800 10.5pt/11mm "Nunito", sans-serif; text-align: center; letter-spacing: 0; }
+h2 { font-size: 12.8pt; font-weight: 800; color: #ad4f2a; margin: 5mm 0 2mm; line-height: 1.25; break-after: avoid; display: flex; align-items: center; gap: 2.6mm; }
+h2::before { content: ""; flex: none; width: 2.4mm; height: 2.4mm; background: #ad4f2a; border-radius: .6mm; transform: rotate(45deg); }
+
+/* Listas: bolinha verde; passos com número em círculo */
+ul, ol { margin: 0 0 3mm; padding: 0; list-style: none; }
+li { position: relative; margin-bottom: 1mm; }
+ul > li { padding-left: 5.5mm; }
+ul > li::before { content: ""; position: absolute; left: .4mm; top: 2.05mm; width: 2.1mm; height: 2.1mm; border-radius: 50%; background: #55734f; }
+ol { counter-reset: passo; }
+ol > li { counter-increment: passo; padding-left: 7.5mm; }
+ol > li::before { content: counter(passo); position: absolute; left: 0; top: .35mm; width: 5mm; height: 5mm; border-radius: 50%; background: #f8d8c3; color: #8f3f20; font: 800 8pt/5mm "Nunito", sans-serif; text-align: center; }
+
+/* Caixas: dica (i, verde) e alerta (!, vermelho) */
+.caixa { position: relative; margin: 2.5mm 0 3.5mm; padding: 3mm 4mm 3mm 13mm; background: #f3f7ef; border: .35mm solid #d6e2cc; border-radius: 3.5mm; break-inside: avoid; }
+.caixa::before { content: "i"; position: absolute; left: 3.6mm; top: 2.8mm; width: 6.4mm; height: 6.4mm; border-radius: 50%; background: #55734f; color: #fff; font: 700 11pt/6.4mm "Fraunces", Georgia, serif; text-align: center; }
+.caixa > :last-child { margin-bottom: 0; }
+.caixa h2 { margin-top: 0; }
+.alerta { background: #fdeee8; border-color: #f2c7b8; }
+.alerta::before { content: "!"; background: #c8452f; font: 800 10.5pt/6.4mm "Nunito", sans-serif; }
+.alerta ul > li::before { background: #c8452f; }
+
+/* Tabelas */
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 2mm 0 3.5mm; font-size: 9.2pt; line-height: 1.33; border: .35mm solid #eadfcd; border-radius: 3.5mm; overflow: hidden; }
+th { background: #ad4f2a; color: #fff; text-align: left; font-weight: 800; padding: 2mm 2.6mm; font-size: 8.8pt; }
+td { padding: 1.7mm 2.6mm; border-top: .25mm solid #efe6d8; vertical-align: top; background: #fff; }
+tr:nth-child(odd) td { background: #fbf6ee; }
+td:first-child { font-weight: 800; color: #3a2a20; }
+tr { break-inside: avoid; }
+
+/* Figuras */
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 2.5mm 0 3.5mm; break-inside: avoid; }
+.figs img, .lado img, .ilus { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4mm; display: block; border: .35mm solid #eadfcd; }
+.figs.baixas img { aspect-ratio: 16 / 9; }
+figcaption { position: relative; margin-top: 1.6mm; padding-left: 6mm; font-size: 8.6pt; line-height: 1.3; font-weight: 700; color: #6b5d50; }
+figcaption::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 4mm; height: .8mm; background: #ad4f2a; border-radius: .4mm; }
+.lado { display: grid; grid-template-columns: 1fr 68mm; gap: 6mm; align-items: center; break-inside: avoid; }
+.corte { width: 100%; height: 46mm; object-fit: cover; border-radius: 4mm; display: block; margin: 1mm 0 2mm; border: .35mm solid #eadfcd; }
+
+/* Capa: página inteira em creme, faixa xadrez, título grande, imagem grande e duas pequenas */
+.capa-g { width: 210mm; height: 296.6mm; background: #fbf6ee; display: flex; flex-direction: column; break-after: page; overflow: hidden; }
+.capa-g .xadrez { flex: none; height: 10mm; background: url("ilustracoes/xadrez.png") left top / auto 10mm repeat-x; }
+.capa-g .miolo { flex: 1; display: flex; flex-direction: column; padding: 13mm 18mm 13mm; }
+.capa-g .sobre { margin: 0 0 4mm; font-size: 8.4pt; font-weight: 800; letter-spacing: .16em; color: #ad4f2a; }
+.capa-g h1 { display: block; margin: 0 0 4mm; padding: 0; border: 0; font-size: 46pt; line-height: 1.02; }
+.capa-g h1::before { content: none; counter-increment: none; }
+.capa-g .sub { margin: 0 0 8mm; max-width: 150mm; font-size: 14pt; line-height: 1.35; color: #5d564e; }
+.capa-g .hero { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: 1fr 1fr; gap: 3.5mm; height: 130mm; margin-bottom: 7mm; }
+.capa-g .hero img { width: 100%; height: 100%; object-fit: cover; border-radius: 5mm; display: block; }
+.capa-g .hero img:first-child { grid-row: 1 / 3; }
+.capa-g .rotulo { margin: 0 0 2.4mm; font-size: 8pt; font-weight: 800; letter-spacing: .16em; color: #6b645c; }
+.capa-g .temas { display: flex; flex-wrap: wrap; gap: 2.4mm; margin-bottom: 6mm; }
+.capa-g .temas span { padding: 1.6mm 3.6mm; background: #fff; border: .35mm solid #eadfcd; border-radius: 99mm; font-size: 9pt; font-weight: 800; color: #3a2a20; }
+.capa-g .temas span::before { content: ""; display: inline-block; width: 1.8mm; height: 1.8mm; margin-right: 1.8mm; border-radius: 50%; background: #ad4f2a; vertical-align: .3mm; }
+.capa-g .pe { margin-top: auto; }
+.capa-g .caixa { background: #fff; border-color: #eadfcd; }
+.capa-g .base { margin: 0; font-size: 8.4pt; color: #6b645c; }
+
+/* Página de emergência para a geladeira */
+.folha { break-before: page; break-after: page; }
+.folha h1 { display: block; margin: 0 0 3mm; padding: 0; border: 0; font-size: 25pt; }
+.folha h1::before { content: none; counter-increment: none; }
+.fone { display: flex; gap: 4mm; margin-bottom: 3mm; }
+.fone div { flex: 1; padding: 2.6mm; background: #c8452f; color: #fff; border-radius: 3.5mm; text-align: center; font-size: 11pt; font-weight: 800; }
+.fone b { display: block; font-size: 30pt; line-height: 1.05; color: #fff; }
+.colunas { display: flex; gap: 4mm; }
+.colunas > div { flex: 1; padding: 3.6mm; background: #fbf6ee; border: .35mm solid #eadfcd; border-radius: 3.5mm; font-size: 10.2pt; line-height: 1.35; }
+.colunas h2 { margin-top: 0; font-size: 14pt; }
+.folha .colunas img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2.5mm; display: block; margin-bottom: 2.5mm; }
+.folha .par { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
+
+/* Guia de início: cartões do kit e faixa de texturas por idade */
+ul.cartoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-bottom: 4mm; }
+ul.cartoes > li { margin: 0; padding: 3.4mm 3.6mm; background: #fbf6ee; border: .35mm solid #eadfcd; border-radius: 3.5mm; font-size: 9.6pt; line-height: 1.38; }
+ul.cartoes > li::before { content: none; }
+ul.cartoes > li b { display: block; margin-bottom: 1mm; font-family: "Fraunces", Georgia, serif; font-size: 11.5pt; font-weight: 700; color: #ad4f2a; }
+.texturas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 2mm 0 3mm; }
+.texturas img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3mm; display: block; }
+.texturas figcaption { padding-left: 0; font-size: 8.4pt; }
+.texturas figcaption::before { content: none; }
+.texturas figcaption span { display: inline-block; margin-right: 1.4mm; padding: .3mm 2mm; border-radius: 99mm; color: #3a2a20; font-weight: 800; }
+
+/* Finger foods: etiqueta da idade na cor da fase e números de receita em destaque */
+h2.idade { font-family: "Fraunces", Georgia, serif; font-size: 15pt; font-weight: 700; color: #3a2a20; gap: 3mm; }
+h2.idade::before { content: none; }
+h2.idade span { flex: none; padding: 1mm 3.2mm; border-radius: 99mm; font: 800 9.4pt "Nunito", sans-serif; color: #3a2a20; }
+.nokit { font-size: 9.4pt; }
+.num { display: inline-block; padding: .2mm 1.8mm; margin-right: .6mm; border-radius: 99mm; background: #ad4f2a; color: #fff; font-size: 8pt; font-weight: 800; }
+
+/* Fontes, em duas colunas */
+.fontes { columns: 2; column-gap: 7mm; }
+.fontes li { break-inside: avoid; }
+.fontes li { padding-left: 4mm; margin-bottom: 1.2mm; font-size: 8.4pt; line-height: 1.3; color: #5d564e; word-break: break-word; }
+.fontes li::before { top: 1.6mm; width: 1.6mm; height: 1.6mm; background: #c9bba8; }

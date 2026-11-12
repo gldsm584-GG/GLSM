@@ -114,6 +114,19 @@
         "--no-clipboard"
       ],
       "port": 4325
+    },
+    {
+      "name": "panela-pagina-de-venda",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--yes",
+        "serve",
+        "infoprodutos/introducao-alimentar-bebe/pagina-de-venda",
+        "-l",
+        "4326",
+        "--no-clipboard"
+      ],
+      "port": 4326
     }
   ]
 }

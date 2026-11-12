@@ -1,0 +1,55 @@
+/* Cardápios e guias: cor chapada, sem degradê, sombra ou transparência (pdf.js) */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Nunito", sans-serif; color: #33302c; font-size: 11pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.pag { width: 210mm; height: 297mm; padding: 14mm 15mm 9mm; background: #fbf6ee; display: flex; flex-direction: column; overflow: hidden; break-after: page; }
+.pag:last-child { break-after: auto; }
+.pag .miolo { flex: 1; min-height: 0; }
+.rodape { margin-top: 3mm; padding-top: 2.2mm; border-top: .25mm solid #e6dccb; font-size: 7.5pt; color: #8a8279; display: flex; justify-content: space-between; }
+.sobre { margin: 0 0 1mm; font-size: 8.5pt; font-weight: 700; letter-spacing: .09em; color: #77706a; }
+h1 { margin: 0 0 4mm; font-size: 21pt; line-height: 1.16; font-weight: 800; }
+h2 { margin: 5mm 0 2mm; font-size: 13.5pt; line-height: 1.2; font-weight: 800; color: #b85c35; }
+h3 { margin: 3mm 0 1mm; font-size: 11pt; font-weight: 800; }
+p { margin: 0 0 2mm; }
+ul, ol { margin: 0 0 2mm; padding-left: 5mm; }
+li { margin-bottom: 1mm; }
+b { font-weight: 800; }
+.caixa { padding: 3.4mm 4.5mm; margin: 2mm 0 3mm; background: #fff; border-left: 1mm solid #f6c9ae; border-radius: 2.5mm; }
+.caixa p:last-child, .caixa ul:last-child, .caixa ol:last-child { margin-bottom: 0; }
+.alerta { background: #fdeae3; border-left-color: #c8452f; }
+table { width: 100%; border-collapse: collapse; margin: 1.5mm 0 3mm; font-size: 9.8pt; line-height: 1.32; background: #fff; }
+th { padding: 1.8mm 2.2mm; text-align: left; font-weight: 800; background: #f6c9ae; }
+td { padding: 1.6mm 2.2mm; border-bottom: .25mm solid #eee3d3; vertical-align: top; }
+tr { break-inside: avoid; }
+
+/* Capa */
+.capa h1 { font-size: 34pt; margin: 2mm 0 2mm; }
+.capa .sub { font-size: 14pt; line-height: 1.3; margin: 0 0 6mm; color: #5d564e; }
+.grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; margin-bottom: 6mm; }
+.grade img { width: 100%; height: 56mm; object-fit: cover; border-radius: 3mm; display: block; }
+
+/* Cardápio */
+.dia { padding: 1.5mm 3mm 1.8mm; margin-bottom: 1.5mm; background: #fff; border-radius: 2mm; border-left: 1mm solid var(--cor); break-inside: avoid; }
+.dia h3 { margin: 0 0 .4mm; font-size: 10pt; color: var(--forte); }
+.linha { display: flex; gap: 2mm; font-size: 8.8pt; line-height: 1.24; margin-bottom: .35mm; }
+.linha i { font-style: normal; font-weight: 700; color: #77706a; width: 23mm; flex: none; }
+.linha span { flex: 1; }
+.linha small { font-size: 7.6pt; font-weight: 700; color: var(--forte); white-space: nowrap; }
+.selo { display: inline-block; padding: 1mm 3mm; border-radius: 2mm; background: var(--cor); font-weight: 800; font-size: 9.5pt; }
+.lista { columns: 2; column-gap: 7mm; }
+.grupo { break-inside: avoid; margin-bottom: 3mm; }
+.grupo h3 { margin: 0 0 1mm; font-size: 10.5pt; color: var(--forte); }
+.item { display: flex; gap: 2mm; align-items: flex-start; font-size: 9.6pt; line-height: 1.3; margin-bottom: .7mm; }
+.item::before { content: ""; flex: none; width: 3.2mm; height: 3.2mm; margin-top: .5mm; background: #fff; border: .3mm solid #b8ad9f; border-radius: .7mm; }
+.item small { color: #8a8279; font-size: 8pt; }
+
+/* Folha de geladeira */
+.folha h1 { font-size: 25pt; margin-bottom: 2mm; }
+.fone { display: flex; gap: 4mm; margin-bottom: 3mm; }
+.fone div { flex: 1; padding: 2.5mm; background: #c8452f; color: #fff; border-radius: 3mm; text-align: center; font-size: 11pt; font-weight: 800; }
+.fone b { display: block; font-size: 30pt; line-height: 1.05; }
+.colunas { display: flex; gap: 4mm; }
+.colunas > div { flex: 1; padding: 3.5mm; background: #fff; border-radius: 3mm; font-size: 10.6pt; line-height: 1.32; }
+.colunas h2 { margin-top: 0; font-size: 14pt; }
+.colunas ol { padding-left: 5mm; }

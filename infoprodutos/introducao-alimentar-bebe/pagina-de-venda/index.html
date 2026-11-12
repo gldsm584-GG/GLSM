@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- noindex enquanto está no endereço provisório: tirar quando tiver domínio próprio -->
+<meta name="robots" content="noindex, nofollow">
+<title>Da Panela pro Pratinho | Introdução alimentar de 6 meses a 2 anos</title>
+<meta name="description" content="Responda 5 perguntas rápidas e veja o que muda na fase do bebê. Receitas, guias e cardápios de 6 meses a 2 anos.">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-volta" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h13M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- Abertura -->
+<section id="abertura" class="tela abertura">
+  <figure class="abertura-foto">
+    <picture>
+      <source media="(min-width: 860px)" srcset="img/capa-ebook.webp" width="720" height="1280">
+      <img src="img/capa-ebook-quadrada.webp" width="800" height="800" alt="Capa do kit Da Panela pro Pratinho: mãe cozinhando no fogão e bebê sorrindo no cadeirão com o pratinho" fetchpriority="high">
+    </picture>
+  </figure>
+  <div class="abertura-texto">
+    <h1 tabindex="-1">Vamos começar a introdução alimentar do bebê?</h1>
+    <p class="abertura-sub">Responda 5 perguntas rápidas e veja o que oferecer na fase do bebê e como o kit ajuda no que mais pesa para você.</p>
+    <button class="botao botao-grande" id="comecar" type="button">Começar <svg width="22" height="22"><use href="#i-seta"/></svg></button>
+    <p class="letrinha">Leva menos de 1 minuto. Sem cadastro.</p>
+  </div>
+</section>
+
+<!-- Perguntas -->
+<section id="pergunta" class="tela quiz" hidden>
+  <header class="quiz-topo">
+    <button class="voltar" id="voltar" type="button" aria-label="Voltar"><svg width="22" height="22"><use href="#i-volta"/></svg></button>
+    <div class="progresso"><div class="progresso-barra" id="barra"></div></div>
+    <span class="contador" id="contador"></span>
+  </header>
+  <div class="quiz-corpo">
+    <h2 id="titulo-pergunta" tabindex="-1"></h2>
+    <div class="opcoes" id="opcoes"></div>
+    <div class="resposta" id="resposta" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- Carregando -->
+<section id="carregando" class="tela carregando" hidden>
+  <svg class="prato" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true">
+    <circle cx="60" cy="60" r="56" fill="#fff" stroke="#f0dfc9" stroke-width="3"/>
+    <circle cx="60" cy="60" r="42" fill="#fbf6ee" stroke="#f0dfc9" stroke-width="2"/>
+    <path class="porcao p1" d="M60 60 L60 24 A36 36 0 0 1 91.2 78 Z" fill="#e7a23c"/>
+    <path class="porcao p2" d="M60 60 L91.2 78 A36 36 0 0 1 28.8 78 Z" fill="#7c9a5e"/>
+    <path class="porcao p3" d="M60 60 L28.8 78 A36 36 0 0 1 60 24 Z" fill="#c8693f"/>
+  </svg>
+  <ul class="etapas" id="etapas" aria-live="polite"></ul>
+</section>
+
+<!-- Página de vendas -->
+<div id="pagina" hidden>
+  <div class="xadrez" aria-hidden="true"></div>
+  <header class="cabecalho"><p class="marca">Da Panela pro Pratinho</p></header>
+
+  <main>
+    <section id="topo-direto" class="direto largura" hidden>
+      <div class="direto-texto">
+        <h1 tabindex="-1">O que oferecer ao bebê dos 6 meses aos 2 anos, com a comida que já sai da sua panela</h1>
+        <p class="abertura-sub">Receitas por idade, guias e cardápios, com base no Guia Alimentar do Ministério da Saúde e nas orientações da Sociedade Brasileira de Pediatria.</p>
+        <ul class="numeros" aria-label="O que vem no Kit Completo">
+          <li><b>300</b><span>receitas com foto</span></li>
+          <li><b>16</b><span>semanas de cardápio</span></li>
+          <li><b>3</b><span>guias ilustrados</span></li>
+        </ul>
+        <p class="numeros-nota">No Kit Completo</p>
+        <a class="botao botao-grande" href="#oferta">Ver os kits <svg width="22" height="22"><use href="#i-seta"/></svg></a>
+        <p class="letrinha"><button class="link" type="button" data-refazer>Prefiro responder às 5 perguntas</button></p>
+      </div>
+      <figure class="direto-foto">
+        <picture>
+          <source media="(min-width: 860px)" srcset="img/capa-ebook.webp" width="720" height="1280">
+          <img src="img/capa-ebook-quadrada.webp" width="800" height="800" alt="Capa do kit Da Panela pro Pratinho: mãe cozinhando no fogão e bebê sorrindo no cadeirão com o pratinho">
+        </picture>
+      </figure>
+    </section>
+
+    <div id="resultado" class="largura estreita"></div>
+
+    <section class="largura secao-kit">
+      <p class="sobretitulo">O que vem no kit</p>
+      <h2>Abre no celular, escolhe pela foto e cozinha</h2>
+      <p class="kit-sub">Não é para ler do começo ao fim. Cada receita ocupa uma página, com a foto do prato, e cada guia tem de 6 a 7 páginas.</p>
+      <div class="carrossel">
+        <ul class="trilho" id="trilho" tabindex="0" aria-label="Páginas de receitas do kit">
+          <li><img src="img/rec-003.webp" width="900" height="1274" alt="Página da receita Pratinho de mandioquinha, feijão-preto, cenoura e carne, da fase de 6 meses" loading="lazy"></li>
+          <li><img src="img/rec-049.webp" width="900" height="1274" alt="Página da receita Tirinhas de omelete, da fase de 6 meses" loading="lazy"></li>
+          <li><img src="img/rec-058.webp" width="900" height="1274" alt="Página da receita Lombo de porco com inhame, lentilha e repolho, da fase de 7 a 8 meses" loading="lazy"></li>
+          <li><img src="img/rec-120.webp" width="900" height="1274" alt="Página da receita Panqueca de banana e aveia em tiras, da fase de 7 a 8 meses" loading="lazy"></li>
+          <li><img src="img/rec-162.webp" width="900" height="1274" alt="Página da receita Peixe com batata-doce, lentilha e couve-flor, da fase de 9 a 11 meses" loading="lazy"></li>
+          <li><img src="img/rec-182.webp" width="900" height="1274" alt="Página da receita Hamburguinho alongado de frango e abóbora, da fase de 9 a 11 meses" loading="lazy"></li>
+          <li><img src="img/rec-224.webp" width="900" height="1274" alt="Página da receita Frango assado com batata, feijão-preto e brócolis, da fase de 1 a 2 anos" loading="lazy"></li>
+          <li><img src="img/rec-260.webp" width="900" height="1274" alt="Página da receita Morango com iogurte natural, da fase de 1 a 2 anos" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="entregas" id="entregas"></div>
+    </section>
+
+    <section class="largura como-feito">
+      <p class="sobretitulo">Como o kit é feito</p>
+      <h2>Do amassadinho ao pedacinho</h2>
+      <p class="kit-sub">Cada fase tem a textura que o Guia Alimentar indica para a idade, e a foto de cada receita mostra como o prato fica.</p>
+      <ul class="texturas">
+        <li style="--cor:#f6c9ae"><img src="img/003.webp" width="640" height="427" alt="Prato de 6 meses, com cada alimento bem amassado" loading="lazy"><span class="fase">6 meses</span><b>Bem amassado com garfo</b></li>
+        <li style="--cor:#f5e3a1"><img src="img/058.webp" width="640" height="427" alt="Prato de 7 a 8 meses, menos amassado" loading="lazy"><span class="fase">7 a 8 meses</span><b>Menos amassado</b></li>
+        <li style="--cor:#cfe3c0"><img src="img/162.webp" width="640" height="427" alt="Prato de 9 a 11 meses, picado" loading="lazy"><span class="fase">9 a 11 meses</span><b>Picado</b></li>
+        <li style="--cor:#c6dcea"><img src="img/224.webp" width="640" height="427" alt="Prato de 1 a 2 anos, em pedaços" loading="lazy"><span class="fase">1 a 2 anos</span><b>Em pedaços, como a família</b></li>
+      </ul>
+      <ul class="pilares">
+        <li><b>Sai da panela da família</b><span>Você separa a porção do bebê antes de acertar o sal, sem fazer duas comidas.</span></li>
+        <li><b>Colher e mão juntos</b><span>Comida na colher e receitas para pegar com a mão, no ritmo do bebê.</span></li>
+        <li><b>Medidas caseiras</b><span>Colher de sopa, colher de chá e unidade. Sem balança.</span></li>
+      </ul>
+    </section>
+
+    <section class="largura cardapio-sec">
+      <div class="cardapio-texto">
+        <p class="sobretitulo">Só no Kit Completo</p>
+        <h2>A semana já vem pronta</h2>
+        <p class="kit-sub">São 16 semanas de cardápio, 4 para cada idade, montadas com as receitas do kit. Você abre o dia e já sabe o que oferecer em cada refeição.</p>
+        <div class="dia-exemplo">
+          <p class="dia-topo"><span>Semana 1 de 6 meses</span><b>Segunda</b></p>
+          <dl>
+            <div><dt>Lanche da manhã</dt><dd>Manga e banana amassadinhas <small>nº 031</small></dd></div>
+            <div><dt>Almoço</dt><dd>Pratinho de arroz, feijão, abóbora e frango <small>nº 001</small></dd></div>
+            <div><dt>Lanche da tarde</dt><dd>Banana amassadinha <small>nº 032</small></dd></div>
+            <div><dt>Com a mão</dt><dd>Tirinhas macias de batata-doce <small>nº 041</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="cardapio-paginas">
+        <figure><img src="img/pg-cardapio.webp" width="620" height="878" alt="Página da semana 1 do cardápio de 6 meses, de segunda a domingo" loading="lazy"><figcaption>A semana inteira numa página</figcaption></figure>
+        <figure><img src="img/pg-lista.webp" width="620" height="878" alt="Página da lista de compras da semana 1, com caixinhas para marcar" loading="lazy"><figcaption>E a lista de compras da semana</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="oferta" id="oferta">
+      <div class="xadrez" aria-hidden="true"></div>
+      <div class="largura oferta-corpo">
+        <h2>Escolha como quer começar</h2>
+        <p class="oferta-frase" id="oferta-frase" hidden>O cardápio pronto, com a lista de compras de cada semana, vem no kit completo.</p>
+
+        <div class="planos">
+          <article class="plano plano-destaque">
+            <img class="plano-capa" src="img/capa-ebook-quadrada.webp" width="800" height="800" alt="Capa do Kit Completo, 300 receitas" loading="lazy">
+            <h3>Kit Completo</h3>
+            <p class="preco"><span>R$</span> 47</p>
+            <p class="preco-conta">Menos de R$ 3 por semana de cardápio</p>
+            <ul class="lista-check">
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>300 receitas, de 6 meses a 2 anos</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>16 semanas de cardápio</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Lista de compras de cada semana</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Guia de finger foods e BLW</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Guia de início</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Guia de Segurança</li>
+            </ul>
+            <a class="botao botao-grande" href="#" data-checkout="completo" data-valor="47">Quero o kit completo</a>
+          </article>
+
+          <article class="plano">
+            <img class="plano-capa" src="img/capa-essencial-quadrada.webp" width="800" height="800" alt="Capa do Kit Essencial, 150 receitas" loading="lazy">
+            <h3>Kit Essencial</h3>
+            <p class="preco"><span>R$</span> 19,90</p>
+            <ul class="lista-check">
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>150 receitas, de 6 meses a 2 anos</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Guia de início</li>
+              <li><svg width="18" height="18"><use href="#i-check"/></svg>Guia de Segurança</li>
+            </ul>
+            <a class="botao botao-contorno" href="#" data-checkout="essencial" data-valor="19.90">Quero o kit essencial</a>
+          </article>
+        </div>
+
+        <div class="garantia">
+          <div class="selo-garantia" aria-hidden="true"><b>7</b><span>dias</span></div>
+          <div><h3>Garantia de 7 dias</h3><p>Se não gostar do kit, peça o reembolso em até 7 dias depois da compra e o valor volta para você.</p></div>
+        </div>
+        <p class="letrinha oferta-letrinha">Pagamento único. Chega no seu e-mail e abre no celular.</p>
+        <p class="aviso-config" id="aviso-config" role="status" hidden>Link de compra ainda não configurado.</p>
+      </div>
+    </section>
+
+    <section class="largura estreita duvidas">
+      <h2>Dúvidas</h2>
+      <details><summary>Como recebo o kit?</summary><p>Chega no seu e-mail assim que a compra é confirmada. São arquivos em PDF, que abrem direto no celular.</p></details>
+      <details><summary>Serve para qual idade?</summary><p>De 6 meses a 2 anos. As receitas são separadas por fase: 6 meses, 7 a 8 meses, 9 a 11 meses e 1 a 2 anos.</p></details>
+      <details><summary>Qual a diferença entre os dois kits?</summary><p>O Kit Essencial tem 150 receitas, o Guia de início e o guia de Segurança. O Kit Completo tem 300 receitas, os mesmos guias, 16 semanas de cardápio com lista de compras e o guia de finger foods e BLW.</p></details>
+      <details><summary>Preciso fazer uma comida separada para o bebê?</summary><p>Não. A criança pode comer a comida da família. O Guia de início mostra como separar a porção antes de acertar o sal e como ajustar a textura para a idade.</p></details>
+      <details><summary>O kit segue o método BLW?</summary><p>O kit usa colher e mão juntos. A Sociedade Brasileira de Pediatria considera as orientações do BLW coerentes com o desenvolvimento infantil, mas não as endossa como forma única de alimentar a criança. O Kit Completo traz um guia sobre o assunto.</p></details>
+      <details><summary>Quem fez o material?</summary><p>O kit foi escrito com base no Guia Alimentar do Ministério da Saúde e nas orientações da Sociedade Brasileira de Pediatria, com as fontes listadas nos guias. Ele não foi revisado por nutricionista ou médico e não substitui o acompanhamento do pediatra.</p></details>
+      <details><summary>E se o bebê tiver alergia ou alguma condição de saúde?</summary><p>Bebês com alergia, prematuros ou com alguma condição de saúde precisam de orientação individual. Converse com o pediatra antes de seguir as receitas.</p></details>
+      <details><summary>Posso imprimir?</summary><p>Sim. Dá para imprimir só o que quiser, como as listas de compras ou a página de emergência do guia de Segurança, para deixar na geladeira.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não gostar, é só pedir o reembolso dentro desse prazo.</p></details>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="largura estreita">
+      <p>Material informativo. Não substitui o acompanhamento do pediatra. Bebês com alergia, prematuros ou com alguma condição de saúde precisam de orientação individual.</p>
+      <p>Baseado no Guia Alimentar do Ministério da Saúde e nas orientações da Sociedade Brasileira de Pediatria. Este material não é oficial nem foi feito por esses órgãos. Imagens ilustrativas geradas por IA.</p>
+      <p class="rodape-links"><button class="link" type="button" data-refazer>Refazer as perguntas</button><a href="politica-de-privacidade.html">Política de privacidade</a></p>
+    </div>
+  </footer>
+
+  <div class="barra-fixa" id="barra-fixa" hidden><a class="botao" href="#oferta">Ver os kits <svg width="20" height="20"><use href="#i-seta"/></svg></a></div>
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>

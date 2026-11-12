@@ -1,0 +1,17 @@
+[
+  {
+    "id": "kit",
+    "titulo": "O que vem no kit",
+    "texto": "O que oferecer ao bebê dos 6 meses aos 2 anos? No Da Panela pro Pratinho são 300 receitas separadas por idade, cada uma com a foto do prato, ingredientes em medida caseira e o passo a passo. Tem 16 semanas de cardápio pronto, com a lista de compras de cada semana, e guias de início, segurança e cortes para comer com a mão. Chega no e-mail e abre no celular. Toque em Saiba mais."
+  },
+  {
+    "id": "panela",
+    "titulo": "Da panela da família",
+    "texto": "A comida do bebê pode sair da mesma panela da família. O Da Panela pro Pratinho mostra como separar a porção antes de acertar o sal e como ajustar a textura em cada idade: bem amassado aos 6 meses, menos amassado aos 7 e 8, picado dos 9 aos 11 e em pedaços depois de 1 ano. São 300 receitas com foto, com base no Guia Alimentar do Ministério da Saúde. Toque em Saiba mais."
+  },
+  {
+    "id": "seguranca",
+    "titulo": "Engasgo e cortes",
+    "texto": "Engasgo ou reflexo? Saber a diferença muda a hora da refeição. O guia de Segurança do Da Panela pro Pratinho mostra o que fazer em cada caso, como cortar cada alimento em cada idade e tem uma página de emergência para deixar na geladeira. E as receitas evitam formatos de risco, como rodelas e bolinhas. Com base nas orientações da Sociedade Brasileira de Pediatria. Toque em Saiba mais."
+  }
+]

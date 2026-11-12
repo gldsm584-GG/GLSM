@@ -152,6 +152,17 @@ order bumps "Caixinhas de Natal" (R$ 4,90) e Kit "Papai Noel passou aqui"
 (R$ 5,80, de R$ 7,60) no ar desde 2026-11-02, com CTA "APROVEITE E LEVE
 JUNTO". Utmify ligada desde 2026-11-03 (integração nativa na Wiapy e conta
 de anúncios Natal Magico; parte 5 do `facebook/subir-campanha.md`). O que falta para lançar fica na seção 6 do `estrutura.md` dele.
+Terceiro: Da Panela pro Pratinho (`infoprodutos/introducao-alimentar-bebe/`),
+introdução alimentar de 6 meses a 2 anos: Kit Essencial R$ 19,90 (150
+receitas) e Kit Completo R$ 47 (300 receitas + cardápio de 16 semanas +
+lista + 3 guias), na Wiapy (checkouts pay.wiapy.com/5YakeCKHwrUv e
+pay.wiapy.com/guh8HUxc1FFc). Página com quiz em da-panela-pro-pratinho.vercel.app.
+Meta próprio desde 2026-11-12: portfólio "Da panela pro pratinho"
+(2928808807494585), página Da Panela pro Pratinho (1398253650044421), conta
+de anúncios Da Panela pro Pratinho (960259126878400, BRL, ainda sem cartão),
+Pixel 1100596266138703 (na página e na Wiapy, com token). 8 anúncios de
+imagem prontos (4:5 e 9:16) em `anuncios/imagens/`, textos do Meta em
+`anuncios/prompts-gpt.md`. O que falta fica na seção 7 do `estrutura.md` dele.
 
 **Clientes ativos:**
 - Plavii (em prospecção — loja Next.js funcional em
@@ -214,6 +225,10 @@ de anúncios Natal Magico; parte 5 do `facebook/subir-campanha.md`). O que falta
 - Logo e identidade visual de um cliente ficam dentro da pasta do
   próprio cliente, não em `identidade/` (essa é reservada pra marca
   pessoal do Gustavo)
+- Ao terminar uma peça (anúncio, imagem, vídeo), deixar na pasta só os
+  arquivos finais que vão ser usados: arquivos de trabalho (original do GPT,
+  versões intermediárias, pranchas de conferência, versões recusadas) vão
+  pra Lixeira do Windows, sem precisar perguntar (pedido do Gustavo em 2026-11-12)
 
 ## Equipe de agentes (Maestri)
 
