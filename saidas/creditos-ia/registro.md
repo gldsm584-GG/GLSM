@@ -146,8 +146,10 @@ Nenhum valor em reais.
 ## Rotina
 
 - Semanal, segunda 16h17, fuso America/Sao_Paulo, nesta mesma sessão.
-- Desde a rodada 2, a versão mais nova deste registro fica na branch
-  `ccr-4e871ea7-s68cwg` (que já inclui tudo da `ccr-da116213-g0pk5h`).
+- A rotina lê a branch `ccr-da116213-g0pk5h`. A rodada 2 foi feita em outra
+  sessão, na branch `ccr-4e871ea7-s68cwg`, e foi trazida pra cá em
+  2026-11-17. Rodadas futuras feitas em outra sessão também precisam vir
+  pra esta branch.
 - Faz: lê este registro, confere se algo mudou nos programas da tabela
   (principalmente a reabertura do Claude Startups), procura ofertas novas
   dos oito provedores sem repetir busca já feita, acompanha pedidos e avisa
