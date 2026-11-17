@@ -23,10 +23,12 @@ investidor ficam fora por enquanto. Ninguém foi inscrito com dado inventado.
 
 1. Sem acesso ao email: não dá pra confirmar cadastro nem ler código.
 2. Sem navegador logado nas contas do Gustavo (nenhum computador conectado).
-3. A rede do ambiente bloqueia os sites oficiais (openai.com, docs.x.ai,
-   ai.google.dev, nvidia.com, aws.amazon.com, vercel.com,
-   azure.microsoft.com). Só abriram claude.com e microsoft.com. O resto foi
-   conferido por busca, e está marcado como "busca" na coluna de fonte.
+3. A rede do ambiente bloqueava os sites oficiais. O Gustavo liberou oito
+   deles em 2026-11-17 e deu pra ler na fonte: Vercel, AWS, Azure e NVIDIA,
+   além de claude.com e microsoft.com. Continuam sem abrir: openai.com
+   (recusa robô, erro 403), ai.google.dev (recusado pelo proxy) e a página
+   de compartilhamento de dados da xAI (não existe mais no endereço antigo,
+   erro 404). Esses seguem marcados como "busca".
 
 Resultado: **nenhuma inscrição enviada e nenhum crédito confirmado** nesta
 rodada. O que saiu foi o mapa validado abaixo.
@@ -74,20 +76,20 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
 | Developer Program + build.nvidia.com | Grátis | acesso gratuito aos modelos do catálogo para protótipo (guias falam em 1.000 créditos; a NVIDIA fala em limite de uso) | cadastro grátis | **Sim** | Não ativado | Gustavo cria a conta em build.nvidia.com | busca (fórum NVIDIA) |
-| Inception | Desconto | descontos e créditos via parceiros | empresa constituída, site, 1 desenvolvedor, menos de 10 anos | Não | — | Reavaliar com CNPJ e site | busca |
+| Inception | Desconto | descontos e créditos via parceiros | empresa constituída, site, 1 desenvolvedor, menos de 10 anos (critérios vêm de guias; a página oficial só lista os benefícios: ferramentas, treinamento, preço preferencial e ofertas de parceiros) | Não | — | Reavaliar com CNPJ e site | oficial (benefícios) + busca (critérios) |
 
 ### AWS
 
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
-| Free Tier para conta nova — aws.amazon.com/free | API | US$ 100 na criação + até US$ 100 por 5 atividades (US$ 20 cada, uma é usar o Bedrock); plano grátis dura 6 meses ou até acabar o crédito, sem cobrança até virar plano pago | ser cliente novo; o cadastro da AWS costuma pedir cartão (a confirmar) | Sim, se nunca teve conta AWS | Não ativado | Gustavo cria a conta escolhendo o plano grátis | busca (aws.amazon.com) |
-| Activate Founders — aws.amazon.com/startups/credits | API | US$ 1.000 (até US$ 5.000); vale em modelos de terceiros no Bedrock, incluindo Claude | startup com site, até 10 anos, sem crédito Activate anterior | Não hoje | — | Reavaliar com site próprio | busca (aws.amazon.com) |
+| Free Tier para conta nova — aws.amazon.com/free | API | US$ 100 na criação + até US$ 100 por 5 atividades (US$ 20 cada, uma é usar o Bedrock); plano grátis dura 6 meses ou até acabar o crédito, sem cobrança até virar plano pago | ser cliente novo (quem já teve conta AWS fica de fora); a AWS diz que a maioria dos cadastros novos não pede forma de pagamento; crédito vence em 6 meses e a conta é suspensa no fim do plano grátis | Sim, se nunca teve conta AWS | Não ativado | Gustavo cria a conta escolhendo o plano grátis | oficial |
+| Activate Founders — aws.amazon.com/startups/credits | API | US$ 1.000 (até US$ 5.000); vale em modelos de terceiros no Bedrock, incluindo Claude | antes da série B, fundada há menos de 10 anos, **conta AWS no plano pago** (com cartão), sem crédito Activate anterior; o formulário pede produto, estágio e perfil da empresa; resposta em 5 a 10 dias úteis | Não hoje | — | Reavaliar com site e empresa. Atenção: usar o plano pago encerra o plano grátis acima | oficial |
 
 ### Vercel
 
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
-| AI Gateway, crédito mensal — vercel.com/docs/ai-gateway/pricing | API | US$ 5 a cada 30 dias por time, começa depois do primeiro pedido; só parte dos modelos; some se comprar crédito | ter time na Vercel | **Sim** (time `glsmteste` já existe) | Não confirmado no painel | Gustavo abre vercel.com → AI Gateway, cria a chave e faz o primeiro pedido. É o caminho mais curto de todos | busca (docs da Vercel) |
+| AI Gateway, crédito mensal — vercel.com/docs/ai-gateway/pricing | API | US$ 5 a cada 30 dias por time, começa depois do primeiro pedido; só parte dos modelos; some se comprar crédito | ter time na Vercel | **Sim** (time `glsmteste` já existe) | Não confirmado no painel | Gustavo abre vercel.com → AI Gateway, cria a chave e faz o primeiro pedido. É o caminho mais curto de todos | oficial |
 | Vercel for Startups — vercel.com/startups/credits | Desconto | desconto no plano Pro; **não cobre** v0 nem AI Gateway | prova de vínculo com parceiro aprovado (aceleradora, fundo) | Não | — | — | busca (vercel.com) |
 
 ### Microsoft
@@ -95,7 +97,7 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
 | Microsoft for Startups — microsoft.com/startups | API | créditos iniciais (valor não está na página; fala-se em US$ 200 a US$ 1.000), até US$ 5.000 com verificação de empresa, até US$ 150 mil com uso; inclui Azure OpenAI | startup com produto de software próprio; conta Microsoft pessoal nunca usada no Azure; verificação de empresa pro degrau de US$ 5 mil | Duvidoso: o Gustavo presta serviço de sites, não tem produto de software próprio | Não inscrito | Se o Gustavo tiver um produto de software em vista, vale tentar. Sem isso, a descrição não seria fiel | oficial (valores) + busca (critérios) |
-| Azure, conta gratuita | API | US$ 200 por 30 dias (não conferido nesta rodada) | cartão | Sim, com cartão | Não ativado | Decisão do Gustavo | não conferido |
+| Azure, conta gratuita | API | US$ 200 por até 30 dias; depois precisa passar pro pagamento por uso pra continuar | só cliente novo do Azure; cartão no cadastro (a página garante que não cobra durante o teste) | Sim, com cartão | Não ativado | Decisão do Gustavo | oficial |
 
 ## Resumo de valores por status
 
@@ -103,9 +105,11 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 - **Solicitado / em análise:** nada.
 - **Ao alcance com login do Gustavo, sem cartão:** Vercel AI Gateway
   (US$ 5/mês), Gemini API grátis e NVIDIA build (sem valor em dinheiro).
-- **Ao alcance, mas pede cartão ou pagamento (decisão do Gustavo):** AWS
-  (até US$ 200), Google Cloud (US$ 300), Azure (US$ 200), xAI (US$ 150/mês
-  depois de gastar US$ 5), OpenAI tokens diários (se o painel oferecer).
+- **Ao alcance com cadastro novo, em geral sem cartão:** AWS Free Tier
+  (US$ 100 na hora, até US$ 200, vence em 6 meses).
+- **Ao alcance, mas pede cartão ou pagamento (decisão do Gustavo):** Google
+  Cloud (US$ 300), Azure (US$ 200), xAI (US$ 150/mês depois de gastar
+  US$ 5), OpenAI tokens diários (se o painel oferecer).
 - **Condicionado a ter empresa, site ou projeto aberto:** AWS Activate
   (US$ 1.000), Microsoft for Startups (até US$ 5.000 no início), Google for
   Startups, Claude Startups (fechado), Codex for Open Source (até
@@ -115,9 +119,9 @@ Nenhum valor em reais.
 
 ## Pendências que dependem do Gustavo
 
-1. Liberar a rede do ambiente pros sites oficiais (pedido feito em
-   2026-11-17) e, se quiser que eu faça cadastros, conectar um computador
-   com navegador logado.
+1. Se quiser que eu faça os cadastros, conectar um computador com
+   navegador logado (Remote Control no app Claude do computador). Sem isso
+   não consigo confirmar email nem entrar nos painéis.
 2. Dizer se quer ampliar pra outros provedores (ex.: Groq, Mistral,
    OpenRouter, Cloudflare, GitHub Models). Sem resposta, sigo só nos oito.
 3. Dizer se aceita programas que pedem cartão ou que usam os dados pra
