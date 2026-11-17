@@ -5,7 +5,7 @@
 > Foco autorizado: OpenAI, Anthropic, xAI, Google, NVIDIA, AWS, Vercel e
 > Microsoft. Outros provedores só depois de o Gustavo autorizar.
 
-**Última rodada:** 2026-11-17 (rodada 1)
+**Última rodada:** 2026-11-17 (rodada 2, mesma data, outra sessão)
 **Rotina:** semanal, segunda 16h17 (America/Sao_Paulo) — ver seção "Rotina".
 
 ## Perfil usado para elegibilidade
@@ -33,6 +33,13 @@ investidor ficam fora por enquanto. Ninguém foi inscrito com dado inventado.
 Resultado: **nenhuma inscrição enviada e nenhum crédito confirmado** nesta
 rodada. O que saiu foi o mapa validado abaixo.
 
+**Rodada 2 (2026-11-17):** continua sem computador conectado e sem acesso a
+email, então de novo nada foi cadastrado. Novidades: a documentação da xAI
+voltou a abrir (docs.x.ai) e foi lida inteira; ai.google.dev agora redireciona
+pra aistudio.google.com, que a rede da sessão bloqueia; openai.com,
+developers.openai.com e chatgpt.com seguem bloqueados. Claude Startups
+conferido de novo na página oficial: continua fechado.
+
 ## Tabela
 
 Tipos: **API** = crédito de API/nuvem · **Plano** = benefício em plano
@@ -46,13 +53,16 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 |---|---|---|---|---|---|---|---|
 | Codex for Open Source (antigo Codex Open Source Fund) — openai.com/form/codex-open-source-fund | API + Plano | até US$ 25 mil em API e 6 meses de ChatGPT Pro (com Codex) | ser mantenedor de projeto de código aberto relevante; análise contínua | Não hoje | Não inscrito | Só vale se o Gustavo tiver um projeto aberto com uso real | busca |
 | Tokens grátis por compartilhar dados — help.openai.com/en/articles/10306912 | API | até 250 mil tokens/dia (modelos maiores) e 2,5 milhões/dia (mini/nano) nos níveis 1–2; zera 00h UTC | conta de API; a oferta só aparece no painel de quem é elegível; a OpenAI passa a usar os dados enviados; passar da cota cobra o pedido inteiro | A verificar no painel | Não ativado | Gustavo abre platform.openai.com → Settings → Data controls → Sharing e vê se a oferta aparece. Nível 1 costuma exigir recarga paga (não fiz) | busca (help.openai.com) |
+| Codex for Students | Plano | US$ 100 em créditos de Codex (relatado ativo em jul/2026, sem data de fim) | ser estudante | Depende: o Gustavo é estudante? | Não inscrito | Gustavo responde; se for, conferir em chatgpt.com/codex com o email da instituição | busca (terceiros, 2026-11-17) |
+| Crédito mensal de API pra assinantes ChatGPT Pro/Business | API | até US$ 500/mês | ter ChatGPT Pro ou Business (plano pago) | Só se já assinar | — | Não assinar só por isso. Se o Gustavo já tiver Pro/Business, conferir em platform.openai.com → Billing | busca (terceiros, 2026-11-17) |
+| Crédito de boas-vindas da API (US$ 5) | API | US$ 5 | conta nova | Incerto | — | Guias de 2026 dizem que muitas contas novas não recebem mais | busca (terceiros, 2026-11-17) |
 | Créditos para startups | API | não publicado (fala-se em US$ 2.500 via investidor parceiro) | indicação de fundo parceiro | Não | — | — | busca |
 
 ### Anthropic
 
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
-| Claude Startups — claude.com/programs/startups | API | créditos de API (só na API direta, não vale em AWS/Google/Azure); até US$ 100 mil extras via fundo parceiro; até US$ 45 mil em ofertas de parceiros | fundadores em estágio inicial; página não lista critérios | Incerto (sem empresa) | **Fechado**: "turma atual cheia, sem novas inscrições" | Rotina confere se reabriu | oficial |
+| Claude Startups — claude.com/programs/startups | API | créditos de API (só na API direta, não vale em AWS/Google/Azure); até US$ 100 mil extras via fundo parceiro; até US$ 45 mil em ofertas de parceiros | fundadores em estágio inicial; página não lista critérios | Incerto (sem empresa) | **Fechado** (conferido de novo na rodada 2): "turma atual cheia, sem novas inscrições"; quem estava em análise foi recusado por email | Rotina confere se reabriu; dá pra assinar a newsletter Claude Startup pra saber da próxima turma | oficial |
 | Claude for Open Source — claude.com/contact-sales/claude-for-oss | Plano | 6 meses grátis do plano mais alto do Claude (a página chama de "Claude Ultra"; guias falam em Max 20x). Vale pro uso do Claude e Claude Code, não é crédito de API | um destes: 500+ repositórios dependentes ou 200 mil downloads/mês; committer de fundação reconhecida; 100+ PRs aceitos em repositórios de terceiros em 12 meses; repositório com 20+ contribuidores externos; pontuação OpenSSF ≥ 0,4. Quem não encaixa pode pedir explicando o projeto | Não hoje | Não inscrito | Idem Codex: depende de projeto aberto | oficial |
 | Crédito de boas-vindas da API (US$ 5) | API | US$ 5 | conta nova no Console | Não confirmado | — | Conferir no Console ao criar a conta | busca (terceiros) |
 
@@ -60,15 +70,15 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
-| Créditos por compartilhar dados | API | US$ 150/mês, não acumula | ter gasto US$ 5 antes; país elegível (Brasil não aparece na lista de excluídos); adesão sem volta; xAI usa os dados | Depende de gastar US$ 5 | Não ativado | Fontes se contradizem sobre o programa ainda existir. Só o painel (console.x.ai → Billing → Credits) confirma. Exige pagamento, então é decisão do Gustavo | busca (cópias da doc) |
+| Créditos por compartilhar dados | API | US$ 150/mês, não acumula (segundo cópias antigas) | ter gasto US$ 5 antes; adesão sem volta | Improvável | **Não consta mais na documentação oficial**: docs.x.ai/console/billing e a doc completa (llms-full.txt) lidas em 2026-11-17 não citam o programa; o painel só fala em código promocional e crédito pré-pago | Considerar encerrado, a menos que apareça no painel console.x.ai → Billing | oficial (ausência, rodada 2) |
 | Crédito de cadastro US$ 25 | API | — | — | — | Relatado como encerrado em 2026-04-13 | — | busca |
 
 ### Google
 
 | Programa | Tipo | Valor | Exigências | Elegível? | Status | Próximo passo | Fonte |
 |---|---|---|---|---|---|---|---|
-| Gemini API, camada gratuita — aistudio.google.com | Grátis | sem valor em dinheiro; limites por minuto/dia que mudam sem aviso | conta Google; sem cartão | **Sim** | Não ativado (precisa login do Gustavo) | Gustavo entra no AI Studio e cria a chave | busca (ai.google.dev) |
-| Google Cloud, teste grátis — cloud.google.com/free | API | US$ 300 por 90 dias | cartão pra verificação; nunca ter sido cliente pago. **Não paga** Gemini API do AI Studio nem modelos de parceiros (Claude no Vertex) | Sim, com cartão | Não ativado | Decisão do Gustavo (pede cartão) | busca (cloud.google.com) |
+| Gemini API, camada gratuita — aistudio.google.com | Grátis | sem valor em dinheiro; limites por minuto/dia que mudam sem aviso (guias falam em cortes de 50% a 90% em dez/2025; em out/2026 cobria modelos Flash, Flash-Lite e Gemma, imagem e vídeo só pagos) | conta Google; sem cartão | **Sim** | Não ativado (precisa login do Gustavo) | Gustavo entra no AI Studio e cria a chave | busca (ai.google.dev) |
+| Google Cloud, teste grátis — cloud.google.com/free | API | US$ 300 por 90 dias | cartão pra verificação; nunca ter sido cliente pago. **Não paga** Gemini API do AI Studio (guias: excluída pra contas abertas depois de 2026-03-02) nem modelos de parceiros (Claude no Vertex) | Sim, com cartão | Não ativado | Decisão do Gustavo (pede cartão) | busca (cloud.google.com) |
 | Google for Startups Cloud — cloud.google.com/startup | API | até US$ 200 mil (US$ 350 mil para IA com investidor), 2 anos | empresa, domínio próprio; trilha de IA exige investidor | Não | — | Reavaliar se abrir CNPJ e site | busca (página oficial citada) |
 
 ### NVIDIA
@@ -101,15 +111,15 @@ de busca citando página oficial ou terceiros, falta abrir a página.
 
 ## Resumo de valores por status
 
-- **Confirmado (saldo disponível):** nada.
+- **Confirmado (saldo disponível):** nada (rodadas 1 e 2).
 - **Solicitado / em análise:** nada.
 - **Ao alcance com login do Gustavo, sem cartão:** Vercel AI Gateway
   (US$ 5/mês), Gemini API grátis e NVIDIA build (sem valor em dinheiro).
 - **Ao alcance com cadastro novo, em geral sem cartão:** AWS Free Tier
   (US$ 100 na hora, até US$ 200, vence em 6 meses).
 - **Ao alcance, mas pede cartão ou pagamento (decisão do Gustavo):** Google
-  Cloud (US$ 300), Azure (US$ 200), xAI (US$ 150/mês depois de gastar
-  US$ 5), OpenAI tokens diários (se o painel oferecer).
+  Cloud (US$ 300), Azure (US$ 200), OpenAI tokens diários (se o painel
+  oferecer). xAI (US$ 150/mês) saiu da lista: não consta mais na doc oficial.
 - **Condicionado a ter empresa, site ou projeto aberto:** AWS Activate
   (US$ 1.000), Microsoft for Startups (até US$ 5.000 no início), Google for
   Startups, Claude Startups (fechado), Codex for Open Source (até
@@ -128,10 +138,16 @@ Nenhum valor em reais.
    treino (xAI, OpenAI).
 4. Informar CNPJ e site, se abrir: destrava a maior parte dos programas de
    startup.
+5. (rodada 2) Responder: é estudante? Já assina ChatGPT Pro ou Business?
+   Cada um destrava uma linha da OpenAI.
+6. (rodada 2) Pra eu ler a página oficial do Gemini, liberar
+   aistudio.google.com na rede do ambiente.
 
 ## Rotina
 
 - Semanal, segunda 16h17, fuso America/Sao_Paulo, nesta mesma sessão.
+- Desde a rodada 2, a versão mais nova deste registro fica na branch
+  `ccr-4e871ea7-s68cwg` (que já inclui tudo da `ccr-da116213-g0pk5h`).
 - Faz: lê este registro, confere se algo mudou nos programas da tabela
   (principalmente a reabertura do Claude Startups), procura ofertas novas
   dos oito provedores sem repetir busca já feita, acompanha pedidos e avisa
@@ -143,3 +159,8 @@ Nenhum valor em reais.
 Cloud, Startups), NVIDIA (Inception, build), AWS (Activate, Free Tier),
 Vercel (AI Gateway, Startups), Microsoft (Startups, Azure grátis); tokens
 grátis da OpenAI por compartilhar dados; países elegíveis do programa da xAI.
+
+2026-11-17 (rodada 2): doc completa da xAI (créditos, compartilhamento de
+dados); camada grátis do Gemini em 2026; créditos grátis da OpenAI pra
+desenvolvedores novos em 2026 (Codex for Students, crédito Pro/Business,
+US$ 5 de boas-vindas); status do Claude Startups.
