@@ -1,0 +1,340 @@
+{
+"duracao": 29.23,
+"palavras": [
+{
+"word": "Esse",
+"start": 0.08,
+"end": 0.24
+},
+{
+"word": "Natal",
+"start": 0.32,
+"end": 0.72
+},
+{
+"word": "tem",
+"start": 0.84,
+"end": 0.96
+},
+{
+"word": "novidade:",
+"start": 1.08,
+"end": 1.84
+},
+{
+"word": "chegou",
+"start": 2.0,
+"end": 2.32
+},
+{
+"word": "o",
+"start": 2.4,
+"end": 2.48
+},
+{
+"word": "Chocolatone!",
+"start": 2.56,
+"end": 3.76
+},
+{
+"word": "Um",
+"start": 3.84,
+"end": 3.92
+},
+{
+"word": "panetone",
+"start": 4.0,
+"end": 4.4
+},
+{
+"word": "macio,",
+"start": 4.48,
+"end": 5.36
+},
+{
+"word": "fofinho,",
+"start": 5.52,
+"end": 6.16
+},
+{
+"word": "com",
+"start": 6.24,
+"end": 6.32
+},
+{
+"word": "bastante",
+"start": 6.52,
+"end": 7.04
+},
+{
+"word": "recheio",
+"start": 7.16,
+"end": 7.52
+},
+{
+"word": "de",
+"start": 7.6,
+"end": 7.64
+},
+{
+"word": "chocolate.",
+"start": 7.68,
+"end": 8.64
+},
+{
+"word": "Olha",
+"start": 8.76,
+"end": 9.12
+},
+{
+"word": "só",
+"start": 9.2,
+"end": 9.36
+},
+{
+"word": "essa",
+"start": 9.48,
+"end": 9.6
+},
+{
+"word": "cobertura",
+"start": 9.68,
+"end": 10.24
+},
+{
+"word": "escorrendo...",
+"start": 10.36,
+"end": 11.6
+},
+{
+"word": "e",
+"start": 11.68,
+"end": 11.76
+},
+{
+"word": "quando",
+"start": 11.8,
+"end": 12.08
+},
+{
+"word": "abre,",
+"start": 12.2,
+"end": 12.56
+},
+{
+"word": "é",
+"start": 12.6,
+"end": 12.64
+},
+{
+"word": "chocolate",
+"start": 12.72,
+"end": 13.2
+},
+{
+"word": "pra",
+"start": 13.28,
+"end": 13.44
+},
+{
+"word": "todo",
+"start": 13.68,
+"end": 14.0
+},
+{
+"word": "lado!",
+"start": 14.08,
+"end": 14.72
+},
+{
+"word": "Ainda",
+"start": 14.8,
+"end": 15.04
+},
+{
+"word": "vem",
+"start": 15.12,
+"end": 15.28
+},
+{
+"word": "com",
+"start": 15.36,
+"end": 15.44
+},
+{
+"word": "brigadeiro",
+"start": 15.56,
+"end": 16.08
+},
+{
+"word": "e",
+"start": 16.12,
+"end": 16.16
+},
+{
+"word": "canudinho",
+"start": 16.24,
+"end": 16.8
+},
+{
+"word": "por",
+"start": 16.88,
+"end": 16.96
+},
+{
+"word": "cima.",
+"start": 17.04,
+"end": 17.6
+},
+{
+"word": "Temos",
+"start": 17.733,
+"end": 18.0
+},
+{
+"word": "três",
+"start": 18.08,
+"end": 18.24
+},
+{
+"word": "tamanhos:",
+"start": 18.32,
+"end": 19.04
+},
+{
+"word": "o",
+"start": 19.08,
+"end": 19.12
+},
+{
+"word": "pequeno",
+"start": 19.2,
+"end": 19.6
+},
+{
+"word": "sai",
+"start": 19.68,
+"end": 19.84
+},
+{
+"word": "por",
+"start": 19.88,
+"end": 19.92
+},
+{
+"word": "R$",
+"start": 20.0,
+"end": 20.4
+},
+{
+"word": "18,",
+"start": 20.4,
+"end": 21.12
+},
+{
+"word": "o",
+"start": 21.16,
+"end": 21.2
+},
+{
+"word": "médio",
+"start": 21.28,
+"end": 21.68
+},
+{
+"word": "por",
+"start": 21.8,
+"end": 21.92
+},
+{
+"word": "R$",
+"start": 21.96,
+"end": 22.16
+},
+{
+"word": "30,",
+"start": 22.16,
+"end": 22.88
+},
+{
+"word": "e",
+"start": 22.92,
+"end": 22.96
+},
+{
+"word": "o",
+"start": 23.0,
+"end": 23.04
+},
+{
+"word": "grande",
+"start": 23.12,
+"end": 23.44
+},
+{
+"word": "por",
+"start": 23.52,
+"end": 23.68
+},
+{
+"word": "R$",
+"start": 23.8,
+"end": 24.16
+},
+{
+"word": "54.",
+"start": 24.16,
+"end": 25.28
+},
+{
+"word": "Faça",
+"start": 25.36,
+"end": 25.6
+},
+{
+"word": "seu",
+"start": 25.64,
+"end": 25.76
+},
+{
+"word": "pedido",
+"start": 25.84,
+"end": 26.16
+},
+{
+"word": "pelo",
+"start": 26.2,
+"end": 26.32
+},
+{
+"word": "WhatsApp",
+"start": 26.4,
+"end": 26.96
+},
+{
+"word": "e",
+"start": 27.04,
+"end": 27.12
+},
+{
+"word": "garanta",
+"start": 27.2,
+"end": 27.6
+},
+{
+"word": "o",
+"start": 27.68,
+"end": 27.76
+},
+{
+"word": "seu",
+"start": 27.8,
+"end": 28.0
+},
+{
+"word": "Chocolatone!",
+"start": 28.04,
+"end": 29.2
+}
+]
+}
