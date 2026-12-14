@@ -1,6 +1,6 @@
 # Chocolatone — anúncio de 30 s (Reels/Stories, 9:16)
 
-Voz: Marianne - Advertisement (ElevenLabs, eleven_v4). Música: ElevenLabs Music, instrumental de Natal.
+Voz: Roberta - Casual Sales (ElevenLabs, eleven_v4). Música: ElevenLabs Music, instrumental de Natal.
 
 | Tempo | Narração | Imagem |
 |---|---|---|
