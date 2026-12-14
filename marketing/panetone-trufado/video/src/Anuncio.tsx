@@ -8,7 +8,7 @@ import { Legenda, quando } from "./Legenda";
 const f = (s: number) => Math.round(s * FPS);
 
 // Cortes amarrados na narração (segundos já com o atraso)
-const tUm = quando("um");
+const tUm = quando("ele");
 const tOlha = quando("olha");
 const tAbre = quando("e", tOlha);
 const tAinda = quando("ainda");
@@ -17,12 +17,12 @@ const tPequeno = quando("pequeno");
 const tMedio = quando("médio");
 const tGrande = quando("grande");
 const tFaca = quando("faça");
-const tChoco = quando("chocolatone");
+const tNome = quando("panetone");
 const tNovidade = quando("novidade");
 
 type Cena = { de: number; ate: number; video: string; inicio: number; zoom: [number, number]; origem?: string };
 const cenas: Cena[] = [
-  { de: 0, ate: tUm, video: "inteiro-2.mp4", inicio: 6.3, zoom: [1.12, 1.0] },
+  { de: 0, ate: tUm, video: "inteiro-2.mp4", inicio: 6.3, zoom: [1.12, 1.0], origem: "50% 80%" },
   { de: tUm, ate: tOlha, video: "recheio.mp4", inicio: 6.0, zoom: [1.0, 1.1] },
   { de: tOlha, ate: tAbre, video: "inteiro-1.mp4", inicio: 12.0, zoom: [1.05, 1.28], origem: "50% 42%" },
   { de: tAbre, ate: tAinda, video: "abrindo.mp4", inicio: 4.6, zoom: [1.0, 1.08] },
@@ -68,14 +68,14 @@ const Neve: React.FC = () => {
   );
 };
 
-// Nome do produto aparecendo quando ela fala "Chocolatone"
+// Nome do produto aparecendo quando ela fala "Panetone Trufado"
 const Marca: React.FC = () => {
   const frame = useCurrentFrame();
   const tag = spring({ frame: frame - f(tNovidade), fps: FPS, config: { damping: 12 } });
-  const nome = spring({ frame: frame - f(tChoco - 0.05), fps: FPS, config: { damping: 9, stiffness: 160 } });
+  const nome = spring({ frame: frame - f(tNome - 0.05), fps: FPS, config: { damping: 9, stiffness: 160 } });
   const sai = interpolate(frame, [f(tUm) - 6, f(tUm)], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ alignItems: "center", top: 170, opacity: sai }}>
+    <AbsoluteFill style={{ alignItems: "center", top: 100, opacity: sai }}>
       <div style={{
         transform: `scale(${tag})`, background: cor.vermelho, color: "#fff", fontFamily: texto, fontWeight: 900,
         fontSize: 40, letterSpacing: 4, padding: "12px 34px", borderRadius: 999, boxShadow: "0 8px 24px rgba(0,0,0,.35)",
@@ -84,10 +84,10 @@ const Marca: React.FC = () => {
       </div>
       <div style={{
         marginTop: 26, transform: `scale(${nome}) rotate(${(1 - nome) * -8}deg)`, fontFamily: titulo, fontWeight: 900,
-        fontSize: 150, color: cor.creme, letterSpacing: -2, lineHeight: 1,
+        fontSize: 128, color: cor.creme, letterSpacing: -2, lineHeight: 0.95, textAlign: "center",
         textShadow: "0 4px 0 #5a2c16, 0 10px 0 #3b1d10, 0 18px 40px rgba(0,0,0,.6)",
       }}>
-        Chocolatone
+        Panetone<br />Trufado
       </div>
     </AbsoluteFill>
   );
@@ -124,8 +124,8 @@ const Precos: React.FC = () => {
           border: `8px solid ${cor.dourado}`, boxShadow: "0 24px 60px rgba(0,0,0,.5)",
           transform: `translateY(${(1 - card) * 300}px) scale(${0.8 + 0.2 * card})`, opacity: card,
         }}>
-          <div style={{ textAlign: "center", fontFamily: titulo, fontWeight: 900, fontSize: 92, color: cor.choco, lineHeight: 1 }}>
-            Chocolatone
+          <div style={{ textAlign: "center", fontFamily: titulo, fontWeight: 900, fontSize: 84, color: cor.choco, lineHeight: 1 }}>
+            Panetone Trufado
           </div>
           <div style={{ textAlign: "center", fontFamily: texto, fontWeight: 800, fontSize: 38, color: cor.vermelho, letterSpacing: 3, marginTop: 12 }}>
             ESCOLHA O SEU TAMANHO
@@ -174,9 +174,8 @@ const Precos: React.FC = () => {
 
 export const Anuncio: React.FC = () => {
   const frame = useCurrentFrame();
-  const fimVoz = TOTAL - 0.6;
   const volMusica = (fr: number) =>
-    interpolate(fr / FPS, [0, 0.4, fimVoz - 0.3, fimVoz + 0.2, TOTAL - 0.4, TOTAL], [0.3, 0.17, 0.17, 0.45, 0.45, 0], {
+    interpolate(fr / FPS, [0, 0.4, TOTAL - 0.4, TOTAL], [0.3, 0.17, 0.17, 0], {
       extrapolateLeft: "clamp", extrapolateRight: "clamp",
     });
   return (

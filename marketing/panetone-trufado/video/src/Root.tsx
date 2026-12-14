@@ -4,5 +4,5 @@ import { Anuncio } from "./Anuncio";
 import { FPS, W, H, TOTAL } from "./tema";
 
 export const Root: React.FC = () => (
-  <Composition id="Chocolatone" component={Anuncio} durationInFrames={TOTAL * FPS} fps={FPS} width={W} height={H} />
+  <Composition id="PanetoneTrufado" component={Anuncio} durationInFrames={TOTAL * FPS} fps={FPS} width={W} height={H} />
 );

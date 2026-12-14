@@ -14,7 +14,7 @@ export const FPS = 30;
 export const W = 1080;
 export const H = 1920;
 export const TOTAL = 30; // segundos
-export const ATRASO = 0.25; // a narração começa 0,25 s depois do início
+export const ATRASO = 0.1; // a narração começa 0,1 s depois do início
 
 export const cor = {
   choco: "#3b1d10",
