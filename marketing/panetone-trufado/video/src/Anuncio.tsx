@@ -101,7 +101,7 @@ const IconeWhats: React.FC<{ size: number }> = ({ size }) => (
 
 const linhas = [
   { nome: "Pequeno", preco: "18", t: tPequeno, escala: 0.7 },
-  { nome: "Médio", preco: "30", t: tMedio, escala: 0.85 },
+  { nome: "Médio", preco: "32", t: tMedio, escala: 0.85 },
   { nome: "Grande", preco: "54", t: tGrande, escala: 1 },
 ];
 
