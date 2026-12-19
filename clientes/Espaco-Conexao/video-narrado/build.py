@@ -108,13 +108,24 @@ vf = [
     f"[cat]ass={os.path.join(S,'legendas.ass')}:fontsdir={os.path.join(S,'fonts')}[vout]",
 ]
 
+SRC_IDX = {"N": 1, "B": 2}
+af2 = [x.replace("[2:a]", "[N:a]").replace("[3:a]", "[B:a]").replace("[0:a]", "[M:a]") for x in af]
+af2 = [x.replace("[N:a]", "[1:a]").replace("[B:a]", "[2:a]").replace("[M:a]", "[0:a]") for x in af2]
+AUD = os.path.join(S, "audio-final.wav")
+# voz e música em passos separados (num grafo só o ffmpeg cortava o áudio aos 10,2s)
+ins = ["-i", SRC, "-i", os.path.join(S, "narracao.mp3"), "-i", os.path.join(S, "frase-brinquedos.mp3")]
+subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", ";".join(af2[:7]), "-map", "[voz]", os.path.join(S, "a_voz.wav")], check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", af2[7], "-map", "[mus]", os.path.join(S, "a_mus.wav")], check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(S, "a_voz.wav"), "-i", os.path.join(S, "a_mus.wav"),
+    "-filter_complex", "[0:a]aformat=channel_layouts=stereo[a];[1:a]aformat=channel_layouts=stereo[b];[a][b]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[o]",
+    "-map", "[o]", "-ar", "48000", AUD], check=True)
+
 cmd = ["ffmpeg", "-y", "-v", "error",
        "-i", SRC,
        "-i", os.path.join(S, "logo.png"),
-       "-i", os.path.join(S, "narracao.mp3"),
-       "-i", os.path.join(S, "frase-brinquedos.mp3"),
-       "-filter_complex", ";".join(vf + af),
-       "-map", "[vout]", "-map", "[aout]",
+       "-i", AUD,
+       "-filter_complex", ";".join(vf),
+       "-map", "[vout]", "-map", "2:a",
        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(TOTAL), OUT]
 subprocess.run(cmd, check=True)
