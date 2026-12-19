@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,2,60,60,540,1
+Style: End,Poppins Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1
+Style: Pill,Poppins ExtraBold,72,&H00000000,&H00000000,&H0000D4FF,&H0000D4FF,0,0,0,0,100,100,0,0,3,18,0,5,40,40,0,1
+Style: Small,Poppins ExtraBold,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,5,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}PROCURANDO{\c&H00FFFFFF&\fscx100\fscy100} O LUGAR
+Dialogue: 0,0:00:00.51,0:00:00.56,Cap,,0,0,0,,PROCURANDO {\c&H0000D4FF&\fscx112\fscy112}O{\c&H00FFFFFF&\fscx100\fscy100} LUGAR
+Dialogue: 0,0:00:00.56,0:00:00.96,Cap,,0,0,0,,PROCURANDO O {\c&H0000D4FF&\fscx112\fscy112}LUGAR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.96,0:00:01.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}PERFEITO{\c&H00FFFFFF&\fscx100\fscy100} PRA SUA
+Dialogue: 0,0:00:01.60,0:00:01.76,Cap,,0,0,0,,PERFEITO {\c&H0000D4FF&\fscx112\fscy112}PRA{\c&H00FFFFFF&\fscx100\fscy100} SUA
+Dialogue: 0,0:00:01.76,0:00:02.00,Cap,,0,0,0,,PERFEITO PRA {\c&H0000D4FF&\fscx112\fscy112}SUA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.00,0:00:02.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}FESTA?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.72,0:00:03.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}CONHEÇA{\c&H00FFFFFF&\fscx100\fscy100} O ESPAÇO
+Dialogue: 0,0:00:03.16,0:00:03.32,Cap,,0,0,0,,CONHEÇA {\c&H0000D4FF&\fscx112\fscy112}O{\c&H00FFFFFF&\fscx100\fscy100} ESPAÇO
+Dialogue: 0,0:00:03.32,0:00:03.76,Cap,,0,0,0,,CONHEÇA O {\c&H0000D4FF&\fscx112\fscy112}ESPAÇO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.76,0:00:04.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}CONEXÃO!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.72,0:00:05.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}SALÃO{\c&H00FFFFFF&\fscx100\fscy100} AMPLO E
+Dialogue: 0,0:00:05.20,0:00:05.56,Cap,,0,0,0,,SALÃO {\c&H0000D4FF&\fscx112\fscy112}AMPLO{\c&H00FFFFFF&\fscx100\fscy100} E
+Dialogue: 0,0:00:05.56,0:00:05.68,Cap,,0,0,0,,SALÃO AMPLO {\c&H0000D4FF&\fscx112\fscy112}E{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.68,0:00:06.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}ILUMINADO,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.36,0:00:06.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}PRA{\c&H00FFFFFF&\fscx100\fscy100} RECEBER TODO
+Dialogue: 0,0:00:06.48,0:00:07.20,Cap,,0,0,0,,PRA {\c&H0000D4FF&\fscx112\fscy112}RECEBER{\c&H00FFFFFF&\fscx100\fscy100} TODO
+Dialogue: 0,0:00:07.20,0:00:07.52,Cap,,0,0,0,,PRA RECEBER {\c&H0000D4FF&\fscx112\fscy112}TODO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.52,0:00:07.84,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}MUNDO{\c&H00FFFFFF&\fscx100\fscy100} COM CONFORTO.
+Dialogue: 0,0:00:07.84,0:00:08.04,Cap,,0,0,0,,MUNDO {\c&H0000D4FF&\fscx112\fscy112}COM{\c&H00FFFFFF&\fscx100\fscy100} CONFORTO.
+Dialogue: 0,0:00:08.04,0:00:08.84,Cap,,0,0,0,,MUNDO COM {\c&H0000D4FF&\fscx112\fscy112}CONFORTO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.84,0:00:09.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}CHURRASQUEIRA{\c&H00FFFFFF&\fscx100\fscy100} COMPLETA E
+Dialogue: 0,0:00:09.52,0:00:12.79,Cap,,0,0,0,,CHURRASQUEIRA {\c&H0000D4FF&\fscx112\fscy112}COMPLETA{\c&H00FFFFFF&\fscx100\fscy100} E
+Dialogue: 0,0:00:12.79,0:00:12.91,Cap,,0,0,0,,CHURRASQUEIRA COMPLETA {\c&H0000D4FF&\fscx112\fscy112}E{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.91,0:00:13.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}ÁREA{\c&H00FFFFFF&\fscx100\fscy100} COBERTA DE
+Dialogue: 0,0:00:13.23,0:00:13.71,Cap,,0,0,0,,ÁREA {\c&H0000D4FF&\fscx112\fscy112}COBERTA{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:13.71,0:00:13.91,Cap,,0,0,0,,ÁREA COBERTA {\c&H0000D4FF&\fscx112\fscy112}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.91,0:00:14.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}FRENTE{\c&H00FFFFFF&\fscx100\fscy100} PRO JARDIM.
+Dialogue: 0,0:00:14.23,0:00:14.43,Cap,,0,0,0,,FRENTE {\c&H0000D4FF&\fscx112\fscy112}PRO{\c&H00FFFFFF&\fscx100\fscy100} JARDIM.
+Dialogue: 0,0:00:14.43,0:00:15.46,Cap,,0,0,0,,FRENTE PRO {\c&H0000D4FF&\fscx112\fscy112}JARDIM.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.14,0:00:16.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}PISCINA{\c&H00FFFFFF&\fscx100\fscy100} COM CASCATA
+Dialogue: 0,0:00:16.50,0:00:16.62,Cap,,0,0,0,,PISCINA {\c&H0000D4FF&\fscx112\fscy112}COM{\c&H00FFFFFF&\fscx100\fscy100} CASCATA
+Dialogue: 0,0:00:16.62,0:00:17.26,Cap,,0,0,0,,PISCINA COM {\c&H0000D4FF&\fscx112\fscy112}CASCATA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.26,0:00:17.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}PRA{\c&H00FFFFFF&\fscx100\fscy100} REFRESCAR O
+Dialogue: 0,0:00:17.50,0:00:18.22,Cap,,0,0,0,,PRA {\c&H0000D4FF&\fscx112\fscy112}REFRESCAR{\c&H00FFFFFF&\fscx100\fscy100} O
+Dialogue: 0,0:00:18.22,0:00:18.46,Cap,,0,0,0,,PRA REFRESCAR {\c&H0000D4FF&\fscx112\fscy112}O{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.46,0:00:19.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}DIA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.39,0:00:19.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}E{\c&H00FFFFFF&\fscx100\fscy100} PRA CRIANÇADA:
+Dialogue: 0,0:00:19.49,0:00:19.65,Cap,,0,0,0,,E {\c&H0000D4FF&\fscx112\fscy112}PRA{\c&H00FFFFFF&\fscx100\fscy100} CRIANÇADA:
+Dialogue: 0,0:00:19.65,0:00:20.65,Cap,,0,0,0,,E PRA {\c&H0000D4FF&\fscx112\fscy112}CRIANÇADA:{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.65,0:00:21.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}BRINQUEDOS{\c&H00FFFFFF&\fscx100\fscy100} E PLAYGROUND!
+Dialogue: 0,0:00:21.38,0:00:21.49,Cap,,0,0,0,,BRINQUEDOS {\c&H0000D4FF&\fscx112\fscy112}E{\c&H00FFFFFF&\fscx100\fscy100} PLAYGROUND!
+Dialogue: 0,0:00:21.49,0:00:22.59,Cap,,0,0,0,,BRINQUEDOS E {\c&H0000D4FF&\fscx112\fscy112}PLAYGROUND!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.59,0:00:23.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}ANIVERSÁRIOS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.47,0:00:24.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}CONFRATERNIZAÇÕES{\c&H00FFFFFF&\fscx100\fscy100} E MUITO
+Dialogue: 0,0:00:24.63,0:00:24.86,Cap,,0,0,0,,CONFRATERNIZAÇÕES {\c&H0000D4FF&\fscx112\fscy112}E{\c&H00FFFFFF&\fscx100\fscy100} MUITO
+Dialogue: 0,0:00:24.86,0:00:25.15,Cap,,0,0,0,,CONFRATERNIZAÇÕES E {\c&H0000D4FF&\fscx112\fscy112}MUITO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.15,0:00:26.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,130,\fscx100\fscy100)}{\c&H0000D4FF&\fscx112\fscy112}MAIS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:26.30,0:00:29.15,End,,0,0,0,,{\an5\pos(540,1380)\fscx60\fscy60\alpha&HFF&\t(0,180,\fscx100\fscy100\alpha&H00&)}RESERVE SUA DATA!
+Dialogue: 1,0:00:26.70,0:00:29.15,Pill,,0,0,0,,{\an5\pos(540,1540)\fscx60\fscy60\alpha&HFF&\t(0,180,\fscx100\fscy100\alpha&H00&)} @espaco.conexao1 
+Dialogue: 1,0:00:27.05,0:00:29.15,Small,,0,0,0,,{\an5\pos(540,1660)\alpha&HFF&\t(0,250,\alpha&H00&)}Chama no direct
